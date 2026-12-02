@@ -790,6 +790,16 @@ function closeStoryGallery() {
 
 const photoAlbums = [
 	      {
+    title: "Jalaa party",
+    photos: [
+
+	"jkupaty.jpg",
+	"jkupatyd.jpg",
+	"jkupatyx.jpg"
+    ]
+},
+	
+	      {
     title: "Jalaka's Bithday",
     photos: [
 
