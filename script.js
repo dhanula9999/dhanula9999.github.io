@@ -789,6 +789,13 @@ function closeStoryGallery() {
 ========================================================= */
 
 const photoAlbums = [
+	      {
+    title: "Jalaka's Bithday",
+    photos: [
+
+	"jalakuvi.jpg"
+    ]
+},
 
 	      {
     title: "Autumn 09/11/2026",
